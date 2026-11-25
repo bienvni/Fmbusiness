@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FMBusiness — Telemóveis, Acessórios &amp; WhatsApp</title>
+  <meta name="description" content="FMBusiness — Loja online de telemóveis, tablets e acessórios em Angola. Encomende pelo WhatsApp. Preços em Kz e USD." />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-content">
+
+      <!-- Logo + Nom de marque -->
+      <a href="#" class="brand" aria-label="FMBusiness Home">
+        <img
+          src="logo-fmbusiness.png"
+          alt="Logo FMBusiness"
+          class="brand-logo-img"
+        />
+        <div class="brand-text">
+          <span class="brand-name">FM<span>Business</span></span>
+          <small id="brand-tagline" class="brand-tag">Loja Tech &amp; Encomendas WhatsApp</small>
+        </div>
+      </a>
+
+      <!-- Navigation desktop -->
+      <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+        <a id="nav-catalog" href="#catalogue">Catálogo</a>
+        <a id="nav-benefits" href="#avantages">Vantagens</a>
+
+        <!-- Sélecteur de langue -->
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="pt">PT</button>
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <!-- Réseaux sociaux -->
+        <div class="social-links" aria-label="Réseaux sociaux">
+          <a
+            href="https://www.facebook.com/FMBusiness"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link social-fb"
+            aria-label="Facebook FMBusiness"
+            title="Facebook FMBusiness"
+          >
+            <!-- Icône Facebook SVG -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987H7.898v-2.89h2.54V9.845c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+            </svg>
+          </a>
+          <a
+            href="https://www.instagram.com/FMBusiness"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link social-ig"
+            aria-label="Instagram FMBusiness"
+            title="Instagram FMBusiness"
+          >
+            <!-- Icône Instagram SVG -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+            </svg>
+          </a>
+        </div>
+
+        <a id="nav-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="btn-nav">
+          <!-- WhatsApp icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right:5px;vertical-align:middle" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          WhatsApp
+        </a>
+      </nav>
+
+      <!-- Bouton hamburger (mobile) -->
+      <button
+        class="hamburger"
+        id="hamburger-btn"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+        type="button"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Overlay menu mobile -->
+  <div class="mobile-menu-overlay" id="mobile-overlay" aria-hidden="true"></div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span id="hero-badge" class="badge">Angola • Preços em Kwanza (Kz) &amp; Dólares (USD $)</span>
+        <h1 id="hero-title">Telemóveis, acessórios e energia. Peça direto no <span>WhatsApp</span>.</h1>
+        <p id="hero-subtitle">
+          iPhone, Android, tablets, carregadores rápidos, capas/boîtiers, cabos USB Type-C e iOS, AirPods, auscultadores, leitores/colunas portáteis, smartwatches e powerbanks.
+        </p>
+        <div class="hero-actions">
+          <a id="hero-cta-catalog" href="#catalogue" class="btn btn-primary">Ver produtos</a>
+          <a id="hero-cta-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Falar no WhatsApp Business
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-banner-box">
+        <!-- Image principale hero (baladeur + produits) -->
+        <img
+          src="imagegeminiheaders.jpg"
+          alt="FMBusiness — Smartphones, Tablettes et Accessoires Tech en Angola"
+          class="hero-banner-img"
+        />
+        <div class="hero-steps-card">
+          <h3 id="steps-title">Como encomendar?</h3>
+          <ol id="steps-list" class="steps-list">
+            <li><strong>Escolha</strong> o produto e veja o preço em Kz / USD.</li>
+            <li><strong>Clique</strong> em « Pedir no WhatsApp ».</li>
+            <li><strong>Confirme</strong> stock e entrega com a FMBusiness.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATALOGUE ===== -->
+  <main id="catalogue" class="container section">
+    <div class="section-header">
+      <div>
+        <h2 id="catalog-title">Catálogo de Produtos</h2>
+        <p id="catalog-subtitle">Preços em Kwanzas (Kz) e equivalência em Dólares (USD $). Clique para abrir o WhatsApp.</p>
+      </div>
+
+      <div class="controls">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Pesquisar produto ou marca..."
+          aria-label="Search product"
+        />
+        <div id="category-filters" class="filters"></div>
+      </div>
+    </div>
+
+    <div id="products-grid" class="products-grid"></div>
+  </main>
+
+  <!-- ===== AVANTAGES ===== -->
+  <section id="avantages" class="benefits-section">
+    <div class="container">
+      <h2 id="benefits-title">Por que escolher a FMBusiness?</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">⚡</div>
+          <h3 id="ben-1-title">Atendimento Rápido</h3>
+          <p id="ben-1-desc">Resposta direta no WhatsApp Business para tirar dúvidas e reservar o seu artigo.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">📱</div>
+          <h3 id="ben-2-title">Variedade Completa</h3>
+          <p id="ben-2-desc">Telefones, tablets, cabos USB-C e iOS, áudio, relógios inteligentes e powerbanks.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">💱</div>
+          <h3 id="ben-3-title">Preços em Kz &amp; USD</h3>
+          <p id="ben-3-desc">Transparência nos preços em Kwanza com equivalência em dólar americano (USD).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="logo-fmbusiness.png" alt="Logo FMBusiness" class="footer-logo" />
+        <div>
+          <strong class="footer-name">FMBusiness</strong>
+          <p id="footer-desc">Vitrine oficial de telemóveis e acessórios — Atendimento WhatsApp Business.</p>
+        </div>
+      </div>
+
+      <!-- Réseaux sociaux footer -->
+      <div class="footer-social">
+        <p class="footer-social-title">Siga-nos</p>
+        <div class="footer-social-icons">
+          <a
+            href="https://www.facebook.com/FMBusiness"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social-link footer-fb"
+            aria-label="Facebook FMBusiness"
+            title="Facebook FMBusiness"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987H7.898v-2.89h2.54V9.845c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+            </svg>
+            <span>Facebook</span>
+          </a>
+          <a
+            href="https://www.instagram.com/FMBusiness"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social-link footer-ig"
+            aria-label="Instagram FMBusiness"
+            title="Instagram FMBusiness"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+            </svg>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+
+      <p class="copyright">© <span id="year"></span> FMBusiness. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Bouton WhatsApp flottant -->
+  <a
+    id="floating-whatsapp"
+    href="#"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Contacter sur WhatsApp"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="floating-wa-text">WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
