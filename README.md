@@ -32,24 +32,6 @@ L'application présente un catalogue regroupant notamment :
 - JavaScript vanilla
 - WhatsApp API via liens `wa.me`
 
-## Utilisation locale
-
-Le projet ne nécessite pas de build ni de dépendance.
-
-1. Cloner le dépôt :
-
-```bash
-git clone https://github.com/bienvni/Fmbusiness.git
-cd Fmbusiness
-```
-
-2. Ouvrir `index.html` directement dans un navigateur, ou lancer un serveur local :
-
-```bash
-python3 -m http.server 8000
-```
-
-3. Accéder à `http://localhost:8000`.
 
 ## Structure du projet
 
@@ -64,17 +46,6 @@ python3 -m http.server 8000
 ├── tabletteettelephone.jpg    # Visuel telephones et tablettes
 └── powerbank.jpg              # Visuel chargeurs et accessoires
 ```
-
-## Configuration
-
-Les paramètres principaux se trouvent dans `script.js` :
-
-- `WHATSAPP_NUMBER` : numéro WhatsApp Business avec l'indicatif pays
-- `UI_TEXT` : traductions Portugais, Français et Anglais
-- `CATEGORIES` : catégories du catalogue
-- `PRODUCTS` : produits, prix, stock et descriptions
-
-Pour modifier les prix, les images ou les informations des produits, il suffit d'éditer les objets du tableau `PRODUCTS` dans `script.js`.
 
 ## Feuille de route
 
