@@ -1,5 +1,5 @@
-// Votre numéro WhatsApp Business (ex: "2449XXXXXXXX")
-const WHATSAPP_NUMBER = "244951239085";
+
+const WHATSAPP_NUMBER = "244xxxxxxxx";
 
 const UI_TEXT = {
   pt: {
